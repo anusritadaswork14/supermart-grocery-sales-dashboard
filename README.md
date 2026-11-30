@@ -99,7 +99,7 @@ This formula divides the sub-category profit by its corresponding sales value. T
 
 ## 5. Dashboard Preview
 
-![Supermart Grocery Sales Dashboard](screenshots/dashboard.png)
+![Supermart Grocery Sales Dashboard](screenshots/Supermart%20Grocery%20Sales%20Dashboard%20Image.png)
 
 The dashboard provides a consolidated view of sales and profitability through six KPI indicators and seven charts.
 
